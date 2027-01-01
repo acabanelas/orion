@@ -1,0 +1,22 @@
+# Archivos privados y credenciales
+.env
+.env.*
+*.key
+*.pem
+
+# Base de datos y volcados
+*.db
+*.sqlite
+*.sql
+
+# Servidor Go (mantener en repositorio privado para Render)
+server.go
+go.mod
+go.sum
+
+# Copias de respaldo y temporales
+old/
+old202631/
+.DS_Store
+Thumbs.db
+*.log
